@@ -5,8 +5,19 @@ import { sessions as LaEscupidera } from "./la-escupidera/sessions.js";
 import { sessions as LCDA } from "./lcda/sessions.js";
 import { sessions as LaReinaCorrupta } from "./la-reina-corrupta/sessions.js";
 import { sessions as LaUltimaHistoriaPirata } from "./la-ultima-historia-pirata/sessions.js";
+import { sessions as MaresBravos } from "./mares-bravos/sessions.js";
 
 export const games = [
+    {
+        title: "El Archipiélago Mares Bravos",
+        tag: "mares-bravos",
+        startDate: "2026",
+        endDate: "Actualidad",
+        order: 1,
+        summary: "Campaña de Daggerheart",
+        tags: ["GM", "Daggerheart"],
+        sessions: MaresBravos
+    },
     {
         title: "La Última Historia Pirata",
         tag: "la-ultima-historia-pirata",
