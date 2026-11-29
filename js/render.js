@@ -36,11 +36,11 @@ const renderDiaryMenu = (sessions) => {
         });
 };
 
-const generateSessionArticle = (session, diary) => {
+const generateSessionArticle = (session) => {
     const articleElement = createElement("article", { class: "session" });
     const titleElement = createElement("h4", {
         class: "title",
-        textContent: `${session.arc ? session.arc + "." : ""}${session.session} - ${session.title}`,
+        textContent: `${session.arc !== undefined ? session.arc + "." : ""}${session.session} - ${session.title}`,
         id: `arc-${session.arc ?? 1}-sesion-${session.session}`
     });
     articleElement.appendChild(titleElement);
@@ -72,7 +72,7 @@ const generateSessionArticle = (session, diary) => {
 const renderDiaryEntries = (sessions, diary) => {
     const sessionsElement = document.querySelector("#sessions");
     if (!sessionsElement) return;
-    let currentArc = 0;
+    let currentArc = undefined;
 
     const checkArc = (sessionArc) => {
         if (sessionArc !== currentArc) {
@@ -92,11 +92,8 @@ const renderDiaryEntries = (sessions, diary) => {
         }));
     }
     sessionsToRender
-        .toSorted((a, b) => {
-            return a.arc ?? 0 < b.arc ?? 0 ? 1 : -1
-        })
         .forEach(session => {
-            checkArc(session.arc ?? 1);
+            checkArc(session.arc ?? 0);
             sessionsElement.appendChild(generateSessionArticle(session, diary));
         });
 };
