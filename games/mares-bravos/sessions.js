@@ -1,10 +1,25 @@
-import { generateImgSources } from "../../js/utils.js";
-
-const imgFolder = "@/assets/imgs/lcda/";
-
-
-
 export const sessions = [
+  {
+    arc: 1,
+    session: 2,
+    title: "Caparaciones violentos",
+    body: [
+      {
+        type: "p",
+        text: "El grupo vuelve a la catedral de coral, a excepción de Lionel que trata de zafarse de la guardia de Liturna.Lucio los recibe con la caravana lista para partir y una vez cargado el hielo en ella se ponen en marcha a Enmen junto a un nuevo integrante del grupo: Wet Inside, el bardo."
+      },
+
+      {
+        type: "p",
+        text: "Durante el camino el grupo aprovecha para hablar de su pasado y conocerse, a la vez que tratan de averiguar que es lo que están transportando hasta Enmen.Shirm entabla amistad con Athos, el humano de la orden del arrecife, quien le da algo de información sobre su deriva y la propia orden.Sin embargo, el grupo ve como esto da lugar a un castigo físico por parte de unos de los Galapa a Athos.La marcha de la caravana continua hasta que cae la noche, cuando se detienen y plantan un campamento.Hublot y Makimo se adentran en el bosque para buscar madera y algo de cena, mientras Shirm y Wet tratan de sacar más información de Athos mientras distraen a los Galapa. "
+      },
+
+      {
+        type: "p",
+        text: "Tras cenar el grupo es atacado por un grupo de lobos que saltan sobre Humblot mientras el resto del grupo gana altura para protegerse.Tras acabar con ellos se preparan para hacer guardia durante la noche."
+      },
+    ]
+  },
   {
     arc: 1,
     session: 1,
